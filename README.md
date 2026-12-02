@@ -1,10 +1,5 @@
 <div align="center">
-
-  <!-- Dynamic Typing Banner -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=3000&pause=1000&color=38BDF8¢er=true&vCenter=true&width=750&lines=Hi%2C+I'm+Juan+Manuel+Lopera+%F0%9F%91%8B;Software+%26+Cloud+Architecture+Engineer;Building+Scalable+Systems+(100K%2B+Users)" alt="Typing SVG" />
-  </a>
-
+  
   <p align="center">
     <b>Systems Engineering @ Universidad EAFIT (100% Merit Scholar)</b> • Medellín, Colombia 🇨🇴
   </p>
