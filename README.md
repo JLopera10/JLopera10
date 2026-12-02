@@ -75,10 +75,14 @@ core_focus:
 
 ---
 
-### Tech Stack
+### Technology Stack & Tools
 
-<div align="left">
-
-**Languages & Databases**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PostgreSQL]([https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,java,cpp,js,ts,react,html,css&perline=8" alt="Languages & Frontend" />
+  </a>
+  <br />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=django,fastapi,postgres,aws,gcp,docker,linux,git,pytorch,vscode,discordjs&perline=11" alt="Backend, Cloud & Tools" />
+  </a>
+</div>
