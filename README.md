@@ -15,7 +15,7 @@
 
 ---
 
-### ⚡ Engineering Snapshot
+### My Engineering Career:
 
 ```yaml
 role: "Software Engineer — Backend, Cloud Architecture & Applied AI"
