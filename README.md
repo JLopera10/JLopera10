@@ -75,7 +75,7 @@ core_focus:
 
 ---
 
-### 🛠️ Tech Stack
+### Tech Stack
 
 <div align="left">
 
