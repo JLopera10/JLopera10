@@ -53,24 +53,6 @@ core_focus:
       </ul>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3> Multimodal AI Personal Shopper</h3>
-      <p><b>Fine-Tuned LLM + Hybrid RAG System</b></p>
-      <ul>
-        <li><b>Model & Retrieval:</b> Fine-tuned <code>Qwen2.5-1.5B-Instruct</code> with <b>LoRA</b> paired with hybrid BM25 + dense vector RAG over Spanish retail corpora.</li>
-        <li><b>LLMOps Observability:</b> Live tracking of latency, tool-usage rate, and retrieval metrics via <b>MLflow</b> and <b>Weights & Biases</b> on Hugging Face Spaces.</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3> <a href="[https://github.com/JLopera10/juanma-camila-aire-emr](https://github.com/JLopera10/juanma-camila-aire-emr)">AWS EMR Air Quality</a> & Medallion ETL</h3>
-      <p><b>Distributed Big Data Engineering</b></p>
-      <ul>
-        <li><b>Cloud Lakehouse:</b> Distributed environmental telemetry processing built on <b>AWS EMR (Apache Spark)</b>, <b>S3</b>, <b>Glue</b>, and <b>Athena</b>.</li>
-        <li><b>Data Quality Pipeline:</b> Multi-hop <i>Bronze → Silver → Gold</i> pipeline in Python, Pandas, and Parquet validating <b>3.72M+</b> NYC TLC trip records.</li>
-      </ul>
-    </td>
-  </tr>
 </table>
 
 ---
